@@ -1,0 +1,32 @@
+{
+  "friedman": {
+    "chi2": 46.59915611814344,
+    "p": 1.8480790795093482e-09,
+    "avg_ranks": {
+      "DFA": 1.7083333333333333,
+      "FA": 4.0,
+      "GA": 1.2916666666666667,
+      "PSO": 3.0,
+      "RS": 5.0
+    },
+    "nemenyi_cd": 1.7609164280756389
+  },
+  "pairwise": {
+    "FA": {
+      "significant_scenarios": 12,
+      "median_A12": 0.9988888888888889
+    },
+    "GA": {
+      "significant_scenarios": 3,
+      "median_A12": 0.4691666666666666
+    },
+    "PSO": {
+      "significant_scenarios": 12,
+      "median_A12": 0.9794444444444443
+    },
+    "RS": {
+      "significant_scenarios": 12,
+      "median_A12": 1.0
+    }
+  }
+}
